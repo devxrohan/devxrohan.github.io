@@ -1,0 +1,14 @@
+[
+  {
+    "target": {
+      "namespace": "android_app",
+      "sha256_cert_fingerprints": [
+        "DC:E8:02:4C:3A:35:C1:EA:C0:CA:8F:DD:49:9D:E3:E8:9B:51:6F:D0:16:00:2A:9E:C2:CD:68:85:3D:7E:6C:BF"
+      ],
+      "package_name": "com.devxrohan.nuvora"
+    },
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ]
+  }
+]
