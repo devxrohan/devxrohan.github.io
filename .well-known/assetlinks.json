@@ -10,5 +10,17 @@
     "relation": [
       "delegate_permission/common.handle_all_urls"
     ]
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.devxrohan.nuvora.kotlin",
+      "sha256_cert_fingerprints": [
+        "E8:BF:4A:BC:71:51:22:54:AC:7A:82:4D:4F:FF:D6:D4:30:46:D3:1F:DD:39:B0:78:9C:3E:83:DC:CC:9B:E2:47"
+      ]
+    }
   }
 ]
